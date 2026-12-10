@@ -1,0 +1,9 @@
+{
+  "name": "Lugoba High School",
+  "short_name": "Lugoba",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#123b32",
+  "icons": []
+}
